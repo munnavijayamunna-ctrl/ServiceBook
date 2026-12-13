@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Service Booking Website</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================================== -->
+    <!-- HEADER SECTION -->
+    <!-- ================================== -->
+
+    <header>
+
+        <h2>ServiceBook</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ================================== -->
+    <!-- HERO SECTION -->
+    <!-- ================================== -->
+
+    <section class="hero">
+
+        <h1>Welcome to ServiceBook</h1>
+
+        <p>
+            Explore our services and book your preferred slot
+            easily and conveniently.
+        </p>
+
+        <a href="#services" class="book-button">
+            Explore Services
+        </a>
+
+    </section>
+
+
+    <!-- ================================== -->
+    <!-- SERVICES SECTION -->
+    <!-- ================================== -->
+
+    <section id="services" class="services">
+
+        <h2>Our Services</h2>
+
+        <p>Discover the services available for booking.</p>
+
+
+        <!-- CSV FILE IMPORT STATUS -->
+
+        <div id="file-status" aria-live="polite">
+            Checking CSV file...
+        </div>
+
+
+        <!-- SEARCH BOX -->
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search services..."
+            aria-label="Search services"
+        >
+
+
+        <!-- SLOT FILTER -->
+
+        <select id="slot-filter">
+
+            <option value="all">All Available Slots</option>
+
+            <option value="09:00">09:00</option>
+
+            <option value="11:00">11:00</option>
+
+            <option value="15:30">15:30</option>
+
+        </select>
+
+
+        <!-- SERVICE CARDS -->
+
+        <div id="service-list" class="service-list">
+
+            <p>Loading services...</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================== -->
+    <!-- BOOKING SECTION -->
+    <!-- ================================== -->
+
+    <section id="booking" class="booking" hidden>
+
+        <h2>Book Your Service</h2>
+
+
+        <!-- SELECTED SERVICE DETAILS -->
+
+        <div id="booking-details">
+
+            <p>Select a service to continue booking.</p>
+
+        </div>
+
+
+        <hr>
+
+
+        <!-- CUSTOMER DETAILS -->
+
+        <h3>Customer Details</h3>
+
+
+        <div class="booking-form">
+
+
+            <!-- CUSTOMER NAME -->
+
+            <label for="customer-name">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Enter your full name"
+                required
+            >
+
+
+            <!-- CUSTOMER EMAIL -->
+
+            <label for="customer-email">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="customer-email"
+                placeholder="Enter your email address"
+                required
+            >
+
+
+            <!-- CUSTOMER PHONE -->
+
+            <label for="customer-phone">
+                Phone Number
+            </label>
+
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="Enter 10-digit phone number"
+                maxlength="10"
+                required
+            >
+
+
+            <!-- BOOKING DATE -->
+
+            <label for="booking-date">
+                Booking Date
+            </label>
+
+            <input
+                type="date"
+                id="booking-date"
+                required
+            >
+
+
+            <!-- AVAILABLE SLOT -->
+
+            <label for="booking-slot">
+                Choose Available Slot
+            </label>
+
+            <select id="booking-slot" required>
+
+                <option value="">Select a slot</option>
+
+                <option value="09:00">09:00</option>
+
+                <option value="11:00">11:00</option>
+
+                <option value="15:30">15:30</option>
+
+            </select>
+
+
+            <!-- CONFIRM BOOKING BUTTON -->
+
+            <button type="button" id="confirm-booking">
+                Confirm Booking
+            </button>
+
+
+            <!-- BOOKING SUCCESS OR ERROR MESSAGE -->
+
+            <div id="booking-message" aria-live="polite"></div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================== -->
+    <!-- CONTACT SECTION -->
+    <!-- ================================== -->
+
+    <footer id="contact">
+
+        <p>Contact Us | ServiceBook</p>
+
+    </footer>
+
+
+    <!-- ================================== -->
+    <!-- JAVASCRIPT FILE -->
+    <!-- ================================== -->
+
+    <script src="js/app.js?v=2"></script>
+
+</body>
+
+</html>

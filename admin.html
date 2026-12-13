@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ServiceBook - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <header class="admin-header">
+        <div>
+            <h1>ServiceBook Admin</h1>
+            <p>Manage your service bookings</p>
+        </div>
+
+        <a href="index.html" class="back-btn">Back to Website</a>
+    </header>
+
+    <main class="dashboard">
+
+        <!-- Dashboard Statistics -->
+        <section class="stats-section">
+
+            <div class="stat-card">
+                <h3>Total Bookings</h3>
+                <p id="total-bookings">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Revenue</h3>
+                <p id="total-revenue">₹0</p>
+            </div>
+
+        </section>
+
+        <!-- All Bookings -->
+        <section class="bookings-section">
+
+            <h2>All Bookings</h2>
+
+            <!-- Search, Date Filter and Refresh -->
+            <div class="booking-controls">
+
+                <input
+                    type="text"
+                    id="search-booking"
+                    placeholder="Search by customer or service..."
+                >
+
+                <input
+                    type="date"
+                    id="date-filter"
+                >
+
+                <button id="refresh-btn" type="button">
+                    Refresh
+                </button>
+
+            </div>
+
+            <p id="loading-message">Loading bookings...</p>
+
+            <!-- Bookings Table -->
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Service</th>
+                            <th>Customer</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Date</th>
+                            <th>Slot</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="bookings-table">
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>
