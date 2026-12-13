@@ -133,4 +133,10 @@ SQLite is used to store customer booking details, including:
 
 ## 11. Conclusion
 
-ServiceBook demonstrates a complete service booking workflow using frontend technologies, Python Flask, and SQLite. It provides service discovery, booking validation, database storage, and an admin dashboard.
+ServiceBook demonstrates a complete service booking workflow using frontend technologies, Python Flask, and SQLite. It provides service discovery, booking validation, database storage, and an admin dashboard.## Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
